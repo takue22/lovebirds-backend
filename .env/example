@@ -1,0 +1,5 @@
+DATABASE_URL=sqlite:///lovebirds_dev.db
+STRIPE_SECRET_KEY=sk_test_xxxxxxxx
+ADMIN_EMAIL=munenetakudzwa@gmail.com
+SENDGRID_API_KEY=SG.xxxxxxxx
+SECRET_KEY=supersecret

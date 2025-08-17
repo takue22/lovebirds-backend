@@ -1,0 +1,551 @@
+id,question_text,category,relationship_stage,type,is_premium
+297f736d-e410-46d1-9459-8acded83e3d2,What value do you cherish most in your partner?,Deep/Serious,1-3 years,button_choice,False
+2a9cc632-7d25-4fdb-af4c-7aa57183fb63,What’s a challenge you overcame together?,Deep/Serious,4-6 months,button_choice,False
+6131808c-d2c7-4a0b-9ed0-741d191a9c09,Would you prefer a big wedding or small one?,Marriage/Long-term,3+ years,button_choice,False
+89dc048c-6add-48d6-8b61-81fe3b65fb23,What was your first impression of your partner?,Romantic,4-6 months,button_choice,False
+aec6be73-663f-4e36-bdc6-9baba98eba40,What’s your favorite memory together?,Romantic,7-12 months,button_choice,False
+ba6ae0ef-9f19-410b-97e7-95a07c7bdcd5,How do you prefer to be comforted when sad?,Intimacy,0-3 months,button_choice,False
+46023fe3-95cd-4cb5-9d75-a7e08e559781,What does commitment mean to you?,Marriage/Long-term,7-12 months,button_choice,False
+04bbcb27-d0b7-4828-bd08-4b4704ddb2ff,What was your first impression of your partner?,Romantic,3+ years,button_choice,False
+6bd53234-67d8-4d3e-b240-dcae0a41ff72,What small gesture makes you feel loved most?,Romantic,1-3 years,button_choice,False
+e6290ecf-95f8-4c95-ba97-74a9e14c6c1c,What’s one thing that annoys you but you accept?,Conflict/Resolution,1-3 years,button_choice,False
+ed9ab234-4661-447a-8fc5-dba8acdcc3b9,What was your first impression of your partner?,Romantic,4-6 months,button_choice,False
+3787c99a-fe14-46af-8742-35bdb221492b,What kind of lifestyle do you envision in the future?,Future Planning,4-6 months,button_choice,False
+0201cbea-b676-4e98-98fc-78bc32043200,Would you ever consider moving abroad together?,Future Planning,7-12 months,button_choice,False
+84d5f649-144f-4d8b-8e5d-79c578c6e19e,Where do you see yourselves in 5 years?,Future Planning,4-6 months,button_choice,False
+2c4129f4-30c6-412e-b756-45eb384270f4,What makes you feel most connected during intimacy?,Intimacy,1-3 years,button_choice,False
+17a051dd-9277-414d-a24e-5eb6baa0137f,What’s your biggest fear in relationships?,Deep/Serious,3+ years,button_choice,False
+944a58c0-260e-4935-9e34-f92f7b29e277,Do you want to buy a house together?,Future Planning,7-12 months,button_choice,False
+e4c30f38-d7fc-4dba-885c-39a0f8862cb8,Do you think it’s okay to go to bed angry?,Conflict/Resolution,1-3 years,button_choice,False
+4f2c8178-18ef-43a9-97e6-f653828076d7,Would you ever consider moving abroad together?,Future Planning,7-12 months,button_choice,False
+c2abd7d0-2bf0-4867-8d66-c668687de8f1,Where do you see yourselves in 5 years?,Future Planning,3+ years,button_choice,False
+52f2676b-71eb-4eca-867a-e945aea9e7b6,Where do you see yourselves in 5 years?,Future Planning,1-3 years,button_choice,False
+ff907bb9-affe-417c-84d3-ae90b816a326,What personal growth have you experienced since meeting your partner?,Deep/Serious,4-6 months,button_choice,False
+5b8c8a83-a698-4453-bc64-f95ca4ab38bd,What personal growth have you experienced since meeting your partner?,Deep/Serious,7-12 months,button_choice,False
+e011cd78-2fa2-42ef-a02d-7eb3baa51490,What’s the most romantic thing your partner has done for you?,Intimacy,7-12 months,button_choice,False
+d3dfae93-45de-4a2c-8f2e-ca04c8359982,Do you want to buy a house together?,Future Planning,7-12 months,button_choice,False
+b012f024-c0a7-47bf-98c6-66f112850458,What’s the best way to calm down during an argument?,Conflict/Resolution,4-6 months,button_choice,False
+1dc8b811-0d6b-419d-8abf-7d11bafe4127,How do you prefer to be comforted when sad?,Intimacy,1-3 years,button_choice,False
+a4a1aed4-eb15-40f7-92d9-50cd83f1eb06,What was your first impression of your partner?,Romantic,0-3 months,button_choice,False
+16bccf31-6fd7-44fc-a030-30f6bfe33704,How many kids would you like to have?,Marriage/Long-term,4-6 months,button_choice,False
+cccbf301-5f78-4547-9c9d-4ec0ac595e7e,Would you ever consider moving abroad together?,Future Planning,1-3 years,button_choice,False
+35706499-9c31-43ea-ab67-f649183d53f9,Do you think it’s okay to go to bed angry?,Conflict/Resolution,1-3 years,button_choice,False
+25a0c8ab-d441-48c2-966a-fc9ceba155ac,"If you had to pick a song for your love story, what would it be?",Romantic,1-3 years,button_choice,False
+044086a0-155a-4afc-9ffc-e7659e5a4b66,What makes you feel most connected during intimacy?,Intimacy,0-3 months,button_choice,False
+4a1508ed-157f-41f1-a74a-a4cbdcc3ef40,Who said 'I love you' first?,Romantic,7-12 months,button_choice,False
+6743c96c-3e79-48bd-a6f6-9073746aab1f,How do you usually solve disagreements?,Conflict/Resolution,4-6 months,button_choice,False
+40414213-3368-40bf-a7b5-f39658f32d80,What’s your biggest fear in relationships?,Deep/Serious,1-3 years,button_choice,False
+4fa73fe1-b03d-4259-ac6e-045ee3a7120a,Do you think it’s okay to go to bed angry?,Conflict/Resolution,7-12 months,button_choice,False
+3ed54aaa-2cc5-4a17-bc35-2ae3f3e70157,Do you think it’s okay to go to bed angry?,Conflict/Resolution,4-6 months,button_choice,False
+5e98b7d9-7939-49d0-85e0-4d17947da149,Who said 'I love you' first?,Romantic,4-6 months,button_choice,False
+bed1fcb9-87e8-47a6-ab2a-ddd6e809a074,What small gesture makes you feel loved most?,Romantic,3+ years,button_choice,False
+5ba52a90-c09c-4816-9505-3402e098efa2,What’s your partner’s weirdest habit?,Fun/Light,1-3 years,button_choice,False
+78d89c63-2ebe-4a35-9fda-696f1fe8e3b3,What’s your biggest fear in relationships?,Deep/Serious,7-12 months,button_choice,False
+0c71895b-a7a4-4aab-8ec2-e7b7c2800eb0,What personal growth have you experienced since meeting your partner?,Deep/Serious,7-12 months,button_choice,False
+0fe807d9-f40f-4424-a28c-7bc8b14dc128,What’s a fantasy you’d like to share with your partner?,Intimacy,4-6 months,button_choice,False
+c8ee21b4-d59a-426b-a571-965887759b31,What’s one thing that annoys you but you accept?,Conflict/Resolution,3+ years,button_choice,False
+bbc63401-9b53-4251-a513-4d11afa30a36,What small gesture makes you feel loved most?,Romantic,1-3 years,button_choice,False
+a565baa9-cb26-4428-8748-7cf6001902dd,What value do you cherish most in your partner?,Deep/Serious,3+ years,button_choice,False
+b9fe6842-5a50-4a94-be74-77e51b1675ea,Where do you see yourselves in 5 years?,Future Planning,3+ years,button_choice,False
+9e7778d5-5295-40f1-9e5b-4ce2f117c6bc,How many kids would you like to have?,Marriage/Long-term,3+ years,button_choice,False
+da226f36-fd36-4024-9aec-ab650ce1c4eb,How do you define trust?,Deep/Serious,7-12 months,button_choice,False
+5fd81ff5-5ce0-407c-988c-a1eb4a12cb77,What traditions would you like to start together?,Marriage/Long-term,7-12 months,button_choice,False
+19899389-7f3d-4806-846f-86c17c88d680,What’s a challenge you overcame together?,Deep/Serious,3+ years,button_choice,False
+d255e449-4472-4b9f-8760-a76e5408ebe7,What does commitment mean to you?,Marriage/Long-term,7-12 months,button_choice,False
+cfcf12d9-1d14-4376-9b66-f3696a594562,What’s your favorite memory together?,Romantic,1-3 years,button_choice,False
+b34587c9-e367-4009-807f-c93585c9811f,"If your relationship was a movie, what genre would it be?",Fun/Light,3+ years,button_choice,False
+36f6ab49-2882-42ff-b4f5-818e32a2cd9d,What was your first impression of your partner?,Romantic,4-6 months,button_choice,False
+bd460947-2018-445e-831d-706864459b77,Who said 'I love you' first?,Romantic,0-3 months,button_choice,False
+fb19b6d3-1658-4cc8-8d63-2999284bbb66,How do you usually solve disagreements?,Conflict/Resolution,4-6 months,button_choice,False
+01c10ef1-6592-42b5-9aaf-028494715755,Do you believe marriage changes a relationship?,Marriage/Long-term,1-3 years,button_choice,False
+5becda13-c17a-4b9c-b2d3-a3b569b6dcd1,Do you think it’s okay to go to bed angry?,Conflict/Resolution,4-6 months,button_choice,False
+5424ddb5-1659-455b-bb84-0ba58d11af15,What makes you feel most connected during intimacy?,Intimacy,1-3 years,button_choice,False
+ea1c9d25-a7ab-4cc0-a180-46c172811807,What’s your biggest fear in relationships?,Deep/Serious,7-12 months,button_choice,False
+a3308313-5c5b-4f3c-8d44-5cbec6f87498,What’s your favorite memory together?,Romantic,7-12 months,button_choice,False
+a53bd4d8-b12d-4d52-baad-eb97f1b1ee6f,Who said 'I love you' first?,Romantic,0-3 months,button_choice,False
+9f1d182a-fee1-4e00-87a8-544df7414881,"If you had to pick a song for your love story, what would it be?",Romantic,1-3 years,button_choice,False
+755063d4-bf15-49db-a79d-42d8946d958b,What small gesture makes you feel loved most?,Romantic,0-3 months,button_choice,False
+cd9d9a24-cd77-42ef-8b7f-6dc7e8920f9d,What’s a fantasy you’d like to share with your partner?,Intimacy,7-12 months,button_choice,False
+82b10387-bf06-4794-84b5-d3a8099d2bf6,"If your relationship was a movie, what genre would it be?",Fun/Light,1-3 years,button_choice,False
+2f0e29b5-0ca3-41fa-9ea8-579ca0071d6c,What does commitment mean to you?,Marriage/Long-term,7-12 months,button_choice,False
+bb516eca-9ef3-4549-a37d-3fbe12cbf81c,Do you believe marriage changes a relationship?,Marriage/Long-term,0-3 months,button_choice,False
+1f7dcb04-9b88-4306-ac61-37ca0988d62d,Who snores louder?,Fun/Light,4-6 months,button_choice,False
+53909eed-2094-49ac-b21f-34de0c098635,Who is more likely to forget an important date?,Fun/Light,7-12 months,button_choice,False
+1ba76657-df12-477d-bad7-c5fde95a4ee7,How do you define trust?,Deep/Serious,0-3 months,button_choice,False
+a2f3c8d2-2b26-46e6-9db3-8737d74dd21a,What’s the funniest thing that happened on a date?,Fun/Light,3+ years,button_choice,False
+e851558c-e63e-4551-9cf8-4184009cf34a,How often do you like to cuddle?,Intimacy,3+ years,button_choice,False
+b55c8698-9a79-4708-83d4-ddeb42b7293c,What’s a fantasy you’d like to share with your partner?,Intimacy,0-3 months,button_choice,False
+1f47c6f3-7fa8-456b-ac2b-c93d37344722,What was your first impression of your partner?,Romantic,0-3 months,button_choice,False
+a1f20fa3-9402-4887-887a-04b3b2a5b6f8,What value do you cherish most in your partner?,Deep/Serious,1-3 years,button_choice,False
+b156a7a2-d37c-47e0-a221-edac1476aa1b,Would you prefer a big wedding or small one?,Marriage/Long-term,4-6 months,button_choice,False
+462c0a87-9193-4157-bf99-b56d0f1a1a5a,What makes you feel most connected during intimacy?,Intimacy,3+ years,button_choice,False
+739511d5-051f-4171-8bdd-7f61f54e4748,What’s a challenge you overcame together?,Deep/Serious,7-12 months,button_choice,False
+ffab5f3e-190f-4ac0-986e-f21710770146,What’s a challenge you overcame together?,Deep/Serious,0-3 months,button_choice,False
+769330f5-06ea-4390-93ab-b8550a604108,What’s a challenge you overcame together?,Deep/Serious,0-3 months,button_choice,False
+4d6a43e5-f06d-4d74-a724-03095bc7c108,Would you ever consider moving abroad together?,Future Planning,1-3 years,button_choice,False
+32e56808-4205-4ac1-a09c-545bedde35e1,What traditions would you like to start together?,Marriage/Long-term,0-3 months,button_choice,False
+46812197-e523-4b02-8bbc-0cb286e86bff,Would you ever consider moving abroad together?,Future Planning,4-6 months,button_choice,False
+60d558a0-d82d-4af4-9675-e9c121bdd7fd,"If you had to pick a song for your love story, what would it be?",Romantic,1-3 years,button_choice,False
+0d9b69af-dae2-48e9-9094-e1e6f1d5c387,How do you usually solve disagreements?,Conflict/Resolution,7-12 months,button_choice,False
+c62a5b0a-1403-4c32-8627-3e09eecd3dca,What value do you cherish most in your partner?,Deep/Serious,0-3 months,button_choice,False
+f8c0eec1-b8e9-4f7d-b251-3290b166738a,How do you define trust?,Deep/Serious,0-3 months,button_choice,False
+b07f07f1-b9e1-4841-9736-3fc40b35903c,What small gesture makes you feel loved most?,Romantic,0-3 months,button_choice,False
+ffdfaccf-c1a9-4796-95ab-4f5841fcbc78,What’s a challenge you overcame together?,Deep/Serious,1-3 years,button_choice,False
+24315236-1d72-49c8-8264-4a8370fd2801,Do you want to buy a house together?,Future Planning,1-3 years,button_choice,False
+da9fe56d-ff53-4b2d-b4b2-705bddeee70d,What makes you feel most connected during intimacy?,Intimacy,0-3 months,button_choice,False
+e68fbc6e-c679-4b28-abed-b27a7ab6dccb,How often do you like to cuddle?,Intimacy,4-6 months,button_choice,False
+f9796ce4-bdcf-4aa8-8374-cf36bc35a624,Would you prefer a big wedding or small one?,Marriage/Long-term,3+ years,button_choice,False
+c660d463-acfc-4b4b-af92-b1749fc9888c,Would you ever consider moving abroad together?,Future Planning,4-6 months,button_choice,False
+d1b5dcb3-f212-4d2b-813f-8371e1c4756b,How do you usually solve disagreements?,Conflict/Resolution,0-3 months,button_choice,False
+c916fc98-13b0-4e50-916a-1de419e2f3f8,What’s a challenge you overcame together?,Deep/Serious,0-3 months,button_choice,False
+712900d5-4d43-43e8-891b-397c79000641,Where do you see yourselves in 5 years?,Future Planning,3+ years,button_choice,False
+019d63bd-9b26-49e6-a6aa-77860d7956f5,What small gesture makes you feel loved most?,Romantic,7-12 months,button_choice,False
+360b840f-a726-4c6d-a990-861cf87f1920,What’s your biggest fear in relationships?,Deep/Serious,3+ years,button_choice,False
+1d63ea49-3ca5-44f3-86f6-d2770c35ebc2,Would you prefer a big wedding or small one?,Marriage/Long-term,3+ years,button_choice,False
+ad9627af-fa5f-45cd-b9a3-af973f6feef0,What’s one fight you look back on and laugh?,Conflict/Resolution,4-6 months,button_choice,False
+2ea49626-c238-4c85-ac50-4b4a39409bfe,How often do you like to cuddle?,Intimacy,1-3 years,button_choice,False
+7ab2c93a-f0e5-4265-be9f-7dca93b8eb42,How do you define trust?,Deep/Serious,7-12 months,button_choice,False
+dba3b7a1-fc6c-41dd-a472-0c6318689c7c,What’s your partner’s weirdest habit?,Fun/Light,1-3 years,button_choice,False
+c24a7c15-9222-4fa7-90e5-9b7bfd5971fb,What value do you cherish most in your partner?,Deep/Serious,0-3 months,button_choice,False
+369de31a-6e8a-4971-ae6b-2b8061da1b74,What’s one thing that annoys you but you accept?,Conflict/Resolution,0-3 months,button_choice,False
+a5ce57f6-270c-4922-8197-b15a35fc2807,What’s your favorite memory together?,Romantic,0-3 months,button_choice,False
+2e5bc27e-6b80-446f-a9f0-3df5c2dcc6e6,Would you ever consider moving abroad together?,Future Planning,0-3 months,button_choice,False
+03da44d7-b837-45e5-9d06-bc6b7b73bfea,What kind of lifestyle do you envision in the future?,Future Planning,7-12 months,button_choice,False
+40b170fe-10b7-47c1-bd1f-b31df9f533c1,Do you want to buy a house together?,Future Planning,3+ years,button_choice,False
+7bc129f9-8f51-4f33-8c77-2e9db555285f,What’s one dream destination you want to visit together?,Future Planning,3+ years,button_choice,False
+5eb540a9-6bc9-498f-a443-ab2208a8c7ff,Do you think it’s okay to go to bed angry?,Conflict/Resolution,7-12 months,button_choice,False
+573448b6-b604-4c53-b0ca-20e786f3becb,"If you had to pick a song for your love story, what would it be?",Romantic,3+ years,button_choice,False
+2f85ca26-f583-424a-b004-af806c424502,How do you usually solve disagreements?,Conflict/Resolution,4-6 months,button_choice,False
+569e4c7a-3466-475f-85b8-0be39ca3fa46,Where do you see yourselves in 5 years?,Future Planning,7-12 months,button_choice,False
+e7fecb32-1c05-4f60-8931-d6a1105259fb,How many kids would you like to have?,Marriage/Long-term,7-12 months,button_choice,False
+511b688d-e1a1-4677-b613-a15e0c872554,What was your first impression of your partner?,Romantic,7-12 months,button_choice,False
+7259e75f-b5e5-4412-a0c1-20c7b4c0d315,What’s the funniest thing that happened on a date?,Fun/Light,4-6 months,button_choice,False
+775767df-8b6e-442b-9c8a-c35cb29de5d8,How do you prefer to be comforted when sad?,Intimacy,4-6 months,button_choice,False
+8d30d13c-f382-448d-9bfb-300b499495e2,What’s the funniest thing that happened on a date?,Fun/Light,3+ years,button_choice,False
+767b446e-d5a0-49e9-a26f-0fc7b983faa7,Would you ever consider moving abroad together?,Future Planning,7-12 months,button_choice,False
+afda5533-debd-423a-ad9c-0a822210b5af,How do you usually solve disagreements?,Conflict/Resolution,0-3 months,button_choice,False
+7bf0234b-9b77-4216-9d9f-749dfb36e0d5,Do you think it’s okay to go to bed angry?,Conflict/Resolution,4-6 months,button_choice,False
+7daedbdb-4df1-466f-957f-956163eea4e3,What traditions would you like to start together?,Marriage/Long-term,3+ years,button_choice,False
+1eb78e75-8368-46a7-853b-94695d2496f6,What makes you feel most connected during intimacy?,Intimacy,7-12 months,button_choice,False
+3c33220e-9d15-4dfd-b646-95ee712a4f4b,What traditions would you like to start together?,Marriage/Long-term,7-12 months,button_choice,False
+59ee63ba-969b-4351-8852-d6c466bba54c,Who said 'I love you' first?,Romantic,7-12 months,button_choice,False
+521e927c-df1c-44a4-add6-22984872818e,What’s one thing that annoys you but you accept?,Conflict/Resolution,7-12 months,button_choice,False
+f4fe1d39-b840-454a-8ba0-96f56de213c6,How often do you like to cuddle?,Intimacy,4-6 months,button_choice,False
+69eac996-8f83-4c9f-9729-b2556a549d39,Would you prefer a big wedding or small one?,Marriage/Long-term,7-12 months,button_choice,False
+ea4c1d42-79b5-46f2-9154-1cd53b746aa0,Would you ever consider moving abroad together?,Future Planning,3+ years,button_choice,False
+88161c7e-3f79-4b24-aad1-880dd2e9a5c6,What’s your favorite memory together?,Romantic,0-3 months,button_choice,False
+672524b2-56c9-4c56-959c-e14290471268,What’s a fantasy you’d like to share with your partner?,Intimacy,7-12 months,button_choice,False
+54b32595-2eee-4eb4-ae06-512aeaff8343,How do you usually solve disagreements?,Conflict/Resolution,0-3 months,button_choice,False
+a9a9fa75-47eb-4836-8228-c9845bb1c212,What’s one thing that annoys you but you accept?,Conflict/Resolution,4-6 months,button_choice,False
+dcf75391-0270-4ebc-b06f-8ed63e01c6e8,How often do you like to cuddle?,Intimacy,3+ years,button_choice,False
+1311a36c-2695-4eb1-ba0d-7a53ce27a876,What does commitment mean to you?,Marriage/Long-term,7-12 months,button_choice,False
+6badd303-5c93-49b3-8b9a-ed2ef541718a,Where do you see yourselves in 5 years?,Future Planning,7-12 months,button_choice,False
+f25bfbce-31a4-4ce2-a93a-94363f738ac8,How do you define trust?,Deep/Serious,0-3 months,button_choice,False
+7918ea4c-716e-4aa3-b901-424748222706,What traditions would you like to start together?,Marriage/Long-term,4-6 months,button_choice,False
+41d1ecc0-3beb-493a-b6d3-cb74a20a19ce,How do you define trust?,Deep/Serious,7-12 months,button_choice,False
+2c643755-0c00-435f-83cb-589c150c3ec0,What makes you feel most connected during intimacy?,Intimacy,1-3 years,button_choice,False
+9f7e6a8c-904b-49fa-85e0-894fd17b09e2,"If your relationship was a movie, what genre would it be?",Fun/Light,1-3 years,button_choice,False
+2c21574e-4948-4896-9747-24df2ca16cde,How do you prefer to be comforted when sad?,Intimacy,4-6 months,button_choice,False
+ca6e3fc7-a21d-437d-8bfb-b639274743a0,What personal growth have you experienced since meeting your partner?,Deep/Serious,4-6 months,button_choice,False
+86e5301f-3a4c-4d3e-8e90-6df10ac3d32b,Who snores louder?,Fun/Light,1-3 years,button_choice,False
+5ceea54f-96e9-4bae-898c-b6b0d8776f67,How do you define trust?,Deep/Serious,3+ years,button_choice,False
+9e1add4b-43fb-4c41-9d2f-74b7650ea381,What’s your biggest fear in relationships?,Deep/Serious,0-3 months,button_choice,False
+4ae1f475-2270-4aa7-bd58-a2cdece5ed60,What’s the funniest thing that happened on a date?,Fun/Light,1-3 years,button_choice,False
+d197495f-59ff-444a-8a13-5642021527b7,Do you think it’s okay to go to bed angry?,Conflict/Resolution,0-3 months,button_choice,False
+c7842ea2-f1e0-4a39-81ae-3334fee79ab2,What’s one dream destination you want to visit together?,Future Planning,0-3 months,button_choice,False
+43500011-8c72-4599-8f30-ad64ff7ba562,Who is more likely to forget an important date?,Fun/Light,1-3 years,button_choice,False
+4fe7987c-3ec1-486d-8282-3c4126121f65,What small gesture makes you feel loved most?,Romantic,4-6 months,button_choice,False
+4ae5fe68-1eb5-4ab6-bd42-0174aadcdc30,Who said 'I love you' first?,Romantic,0-3 months,button_choice,False
+4d43c638-7e80-4cf7-81b2-c2445bf2bee9,Who is more likely to forget an important date?,Fun/Light,3+ years,button_choice,False
+b0bc7862-c251-49a6-a3b0-e49ae347de4a,Do you want to buy a house together?,Future Planning,7-12 months,button_choice,False
+850ab6fd-bc1b-4fc9-915b-cce04b0aadc8,What’s the funniest thing that happened on a date?,Fun/Light,7-12 months,button_choice,False
+286bd283-5f80-4838-8c73-3c31de0db96a,Who snores louder?,Fun/Light,0-3 months,button_choice,False
+79fe057c-940f-44ca-bc42-3b1ae5346fb3,What’s one thing that annoys you but you accept?,Conflict/Resolution,7-12 months,button_choice,False
+7fa98d33-bf66-41a7-8e82-df5e84f799b7,What’s one dream destination you want to visit together?,Future Planning,4-6 months,button_choice,False
+39e430ce-3c40-4c28-9e32-4ea6cb155861,Would you ever consider moving abroad together?,Future Planning,0-3 months,button_choice,False
+ac9ebe90-56af-42ce-8770-060be839df78,What value do you cherish most in your partner?,Deep/Serious,0-3 months,button_choice,False
+6fb5a43a-7357-4930-93f9-21777ee548c2,How do you define trust?,Deep/Serious,3+ years,button_choice,False
+ce12bbbc-ecd7-46d1-9b87-50ec1d090cd9,Do you want to buy a house together?,Future Planning,4-6 months,button_choice,False
+1dac7260-ffc5-46f0-b19e-a502ba8a4269,Would you ever consider moving abroad together?,Future Planning,0-3 months,button_choice,False
+deb267a7-b888-4222-a98e-9fa311ee4738,What value do you cherish most in your partner?,Deep/Serious,0-3 months,button_choice,False
+8d1b187f-13fd-44ff-a43c-905841377984,Who snores louder?,Fun/Light,7-12 months,button_choice,False
+74016b19-48a1-46a9-bb1e-a5b0bdef25f5,How do you usually solve disagreements?,Conflict/Resolution,4-6 months,button_choice,False
+2d948cb5-5ed3-4111-b97b-0ad938fed1b7,Do you want to buy a house together?,Future Planning,7-12 months,button_choice,False
+251ec883-b2b5-464a-aa96-26852ce26372,How do you define trust?,Deep/Serious,3+ years,button_choice,False
+d2e237f0-7013-45b2-83c4-1e9ee9b633e9,How do you prefer to be comforted when sad?,Intimacy,1-3 years,button_choice,False
+dc806d0a-cb93-488c-b738-c414d8db0f46,What’s one fight you look back on and laugh?,Conflict/Resolution,1-3 years,button_choice,False
+9a872c8f-48b2-47bf-ae5f-23f687e87ae0,What kind of lifestyle do you envision in the future?,Future Planning,1-3 years,button_choice,False
+686ccc29-113a-42f5-b079-593c3c40d3c2,What makes you feel most connected during intimacy?,Intimacy,1-3 years,button_choice,False
+556c07d8-9aba-4b2e-b14b-5dbe49b972ab,How do you usually solve disagreements?,Conflict/Resolution,1-3 years,button_choice,False
+22c62e26-9eb8-4d74-b017-6a304f21e1b3,"If your relationship was a movie, what genre would it be?",Fun/Light,4-6 months,button_choice,False
+c77337fb-55d4-4d3d-aaf4-df662ce7cb6a,What makes you feel most connected during intimacy?,Intimacy,0-3 months,button_choice,False
+be3e4b95-d429-4bc7-828c-b0e78bf2693e,What personal growth have you experienced since meeting your partner?,Deep/Serious,1-3 years,button_choice,False
+7782b0c7-100c-4aca-973a-4565b6a980d3,What’s one fight you look back on and laugh?,Conflict/Resolution,1-3 years,button_choice,False
+c6c3062b-858c-4b55-bcf0-cf2c5cc67769,How do you usually solve disagreements?,Conflict/Resolution,7-12 months,button_choice,False
+0779fcdc-6a97-4a75-9997-a899a1e93a8f,What’s one fight you look back on and laugh?,Conflict/Resolution,7-12 months,button_choice,False
+87180281-6298-4e57-806c-6d85f91c23d1,What personal growth have you experienced since meeting your partner?,Deep/Serious,4-6 months,button_choice,False
+fd11d9b7-d0b8-4990-a0a8-e37e1d26634d,What’s your partner’s weirdest habit?,Fun/Light,4-6 months,button_choice,False
+0b936806-75a5-4a84-9f4b-03facbb5bf2c,Do you want to buy a house together?,Future Planning,4-6 months,button_choice,False
+f05e10a7-0b5d-4aa3-a809-cd4de8067c1c,How do you prefer to be comforted when sad?,Intimacy,3+ years,button_choice,False
+49132c2f-e5dd-43d7-b559-03f5b310bb8c,Do you believe marriage changes a relationship?,Marriage/Long-term,0-3 months,button_choice,False
+7a0fed4e-f18a-4a58-9736-640702ef8cf1,What’s the funniest thing that happened on a date?,Fun/Light,4-6 months,button_choice,False
+78ab5e06-7da9-4b5b-b63f-2b1d979680ca,"If you had to pick a song for your love story, what would it be?",Romantic,3+ years,button_choice,False
+9fafd0b5-0ffb-4cd6-966a-87a2c7904749,What was your first impression of your partner?,Romantic,3+ years,button_choice,False
+53bc5ca5-d041-4ffe-a43a-455ebc5f08d1,What value do you cherish most in your partner?,Deep/Serious,7-12 months,button_choice,False
+b056e478-b48f-402f-848d-410492b4ce65,How often do you like to cuddle?,Intimacy,3+ years,button_choice,False
+6f744a89-9b97-4845-bdd6-ea90ddd3e300,What’s a fantasy you’d like to share with your partner?,Intimacy,4-6 months,button_choice,False
+16f83bed-af90-491b-95be-eef6e68945e4,How many kids would you like to have?,Marriage/Long-term,7-12 months,button_choice,False
+4189ec71-9f23-4223-b915-2fe549abe8d8,Would you prefer a big wedding or small one?,Marriage/Long-term,3+ years,button_choice,False
+bf8995cb-8190-4321-9917-ee5d4f005b90,Do you want to buy a house together?,Future Planning,1-3 years,button_choice,False
+0b586d3a-f10c-4cf3-be58-c5b10a71f898,How do you usually solve disagreements?,Conflict/Resolution,3+ years,button_choice,False
+50eb5bfa-986f-47f6-97e3-6f17649b6a24,How do you prefer to be comforted when sad?,Intimacy,0-3 months,button_choice,False
+a7a81c61-9cfd-4678-b41b-75c56ec5ce5b,Where do you see yourselves in 5 years?,Future Planning,1-3 years,button_choice,False
+be5533fe-0818-4e96-936f-1eda6b87ffd0,Do you think it’s okay to go to bed angry?,Conflict/Resolution,4-6 months,button_choice,False
+6ac6d498-70a1-445a-a924-87649f5ea5a9,What kind of lifestyle do you envision in the future?,Future Planning,7-12 months,button_choice,False
+c6c23f9b-19ef-48b1-a421-1243eae0f55e,What’s your biggest fear in relationships?,Deep/Serious,3+ years,button_choice,False
+ef0fa2e7-75b7-4061-9510-c103194c7ecc,Do you think it’s okay to go to bed angry?,Conflict/Resolution,7-12 months,button_choice,False
+d3efa478-e2cf-4808-81ba-cb2e2a545108,Would you prefer a big wedding or small one?,Marriage/Long-term,4-6 months,button_choice,False
+72466e99-99bc-46f4-b0f0-7aa1968f2d23,Who is more likely to forget an important date?,Fun/Light,7-12 months,button_choice,False
+2a9de91b-1933-4b36-a2f0-9b1c1a519a66,How do you define trust?,Deep/Serious,3+ years,button_choice,False
+df0c6fa3-8726-4a0b-aeb2-89df1ef2a395,What traditions would you like to start together?,Marriage/Long-term,3+ years,button_choice,False
+9a8693b1-824d-4a81-b07a-56ff68938bf5,What value do you cherish most in your partner?,Deep/Serious,7-12 months,button_choice,False
+8d42e485-488a-47f0-ac2d-29badea32023,Who said 'I love you' first?,Romantic,3+ years,button_choice,False
+81443482-e441-45ad-86a7-6c553a1fc129,What personal growth have you experienced since meeting your partner?,Deep/Serious,1-3 years,button_choice,False
+0da2c178-8584-4c2d-a730-ba35d9420eee,What’s the most romantic thing your partner has done for you?,Intimacy,0-3 months,button_choice,False
+557b123c-2f68-4316-a2c0-8ec711a0a204,What makes you feel most connected during intimacy?,Intimacy,4-6 months,button_choice,False
+981dc9ea-8e0a-4ee8-b30b-a2bf7375f748,What’s your favorite memory together?,Romantic,4-6 months,button_choice,False
+a111af74-376c-4ca1-b464-107a2daccbc1,How do you prefer to be comforted when sad?,Intimacy,1-3 years,button_choice,False
+6d31788b-d59a-42cc-91d8-bd4dc94e65d6,What’s a fantasy you’d like to share with your partner?,Intimacy,1-3 years,button_choice,False
+9e6b5b7d-e9ad-4335-aaa1-73bff51ee1c4,What makes you feel most connected during intimacy?,Intimacy,0-3 months,button_choice,False
+942530fe-5bf9-423f-b6d0-b682bd2da281,Do you think it’s okay to go to bed angry?,Conflict/Resolution,1-3 years,button_choice,False
+b7cc0ec7-b030-4381-b2f2-dec0552bfc01,How many kids would you like to have?,Marriage/Long-term,4-6 months,button_choice,False
+29ef130d-86ae-46e0-b414-ece17e08a3ea,"If your relationship was a movie, what genre would it be?",Fun/Light,1-3 years,button_choice,False
+69a045db-ab9c-431b-b527-19743265a26d,Do you think it’s okay to go to bed angry?,Conflict/Resolution,7-12 months,button_choice,False
+806c155f-8513-4361-a7a2-9c0f6a5bf490,Who is more likely to forget an important date?,Fun/Light,0-3 months,button_choice,False
+39f8324a-7350-4132-9c54-dc60796b7be0,Where do you see yourselves in 5 years?,Future Planning,1-3 years,button_choice,False
+1fcf7919-d0d6-440b-9feb-2520e3c04d0a,Would you ever consider moving abroad together?,Future Planning,7-12 months,button_choice,False
+a7a37a1d-9d63-4c58-a147-7118d808c311,Where do you see yourselves in 5 years?,Future Planning,3+ years,button_choice,False
+a0022a11-fbd7-49b6-a27a-15fdbb00063f,What small gesture makes you feel loved most?,Romantic,7-12 months,button_choice,False
+523be494-5a5e-46b2-9510-f15d0215d496,What was your first impression of your partner?,Romantic,0-3 months,button_choice,False
+a4f7db35-749f-468f-b61f-f847fe1f24d1,How do you define trust?,Deep/Serious,7-12 months,button_choice,False
+982c9995-4e97-4659-a9ad-6837d032297a,Would you prefer a big wedding or small one?,Marriage/Long-term,7-12 months,button_choice,False
+029308ca-60ce-4089-90d7-b51b96c50adf,How do you define trust?,Deep/Serious,1-3 years,button_choice,False
+18a8a96f-b043-422e-bbfb-49df2cbf9ff5,Who snores louder?,Fun/Light,0-3 months,button_choice,False
+2f5603d7-ab72-47f6-8eb4-209ba6005587,How do you prefer to be comforted when sad?,Intimacy,1-3 years,button_choice,False
+a1cbc1fc-6814-4fc4-83da-aa0df36b76bd,How many kids would you like to have?,Marriage/Long-term,4-6 months,button_choice,False
+545f351f-a2ef-46de-b603-e0badb2d3329,What kind of lifestyle do you envision in the future?,Future Planning,0-3 months,button_choice,False
+9896439c-1f50-4d75-8dd2-8958b83654ca,Do you want to buy a house together?,Future Planning,3+ years,button_choice,False
+eda81584-c8fd-476d-b328-1d5d346e47a1,What traditions would you like to start together?,Marriage/Long-term,3+ years,button_choice,False
+f2069f27-d2a4-46ab-9753-56e2fe21efbe,Who is more likely to forget an important date?,Fun/Light,4-6 months,button_choice,False
+ef5b5b36-0b80-4741-93ca-daa1fa76e41d,What was your first impression of your partner?,Romantic,0-3 months,button_choice,False
+2bff9290-57a9-4fbf-bcb9-35b77a3d1fac,What’s one fight you look back on and laugh?,Conflict/Resolution,4-6 months,button_choice,False
+65bc7bc4-d343-4e3d-8962-5df776bbb09c,What makes you feel most connected during intimacy?,Intimacy,3+ years,button_choice,False
+4f98b513-a839-4c1f-992e-5c32f9dfcce7,Who is more likely to forget an important date?,Fun/Light,7-12 months,button_choice,False
+217b9c8a-6889-41c7-bebd-ceee85d743a4,What’s one fight you look back on and laugh?,Conflict/Resolution,3+ years,button_choice,False
+412394fb-4f4f-4e72-a36e-98254730aeee,"If you had to pick a song for your love story, what would it be?",Romantic,4-6 months,button_choice,False
+9ec64093-b4a2-4354-b421-a8d179024426,What’s the most romantic thing your partner has done for you?,Intimacy,4-6 months,button_choice,False
+891336db-d113-4d76-b190-927da2cd56d2,What traditions would you like to start together?,Marriage/Long-term,1-3 years,button_choice,False
+8a054294-aba6-49cd-b1de-a0010e0a21d1,What’s a fantasy you’d like to share with your partner?,Intimacy,4-6 months,button_choice,False
+0fec6cf8-8efc-404a-b566-89b480a7a526,How many kids would you like to have?,Marriage/Long-term,0-3 months,button_choice,False
+b4277031-8b4b-4ceb-a1ce-bc2e4ad1a92f,Who said 'I love you' first?,Romantic,0-3 months,button_choice,False
+1da62e12-f3e4-48ac-8159-956a2b20f56e,What value do you cherish most in your partner?,Deep/Serious,4-6 months,button_choice,False
+d855ee42-7a7b-4681-902d-016f3c3932bc,What’s one thing that annoys you but you accept?,Conflict/Resolution,3+ years,button_choice,False
+15d8cfec-3c42-4cc5-9ef7-d53e747f48c0,What traditions would you like to start together?,Marriage/Long-term,4-6 months,button_choice,False
+410f4e5f-8d1d-454c-9222-27ece21c9069,"If you had to pick a song for your love story, what would it be?",Romantic,1-3 years,button_choice,False
+6dfc0c49-3413-4192-918a-f98dd9c23ebf,How do you prefer to be comforted when sad?,Intimacy,4-6 months,button_choice,False
+46205038-335b-4984-824e-200b176c2a76,What’s one thing that annoys you but you accept?,Conflict/Resolution,0-3 months,button_choice,False
+feff1a4d-bba8-453f-afd7-c8bed1da341f,How do you prefer to be comforted when sad?,Intimacy,7-12 months,button_choice,False
+bdfcfa93-6f09-4c1b-8d9b-b1deeaa40fff,What does commitment mean to you?,Marriage/Long-term,7-12 months,button_choice,False
+c81150c9-cd60-4b3d-a5ea-f1f1e1256409,How many kids would you like to have?,Marriage/Long-term,0-3 months,button_choice,False
+3112f6b5-2e02-493b-930d-3c86288605be,What was your first impression of your partner?,Romantic,4-6 months,button_choice,False
+32b1a875-b046-400d-bceb-fa51e84c24c4,What personal growth have you experienced since meeting your partner?,Deep/Serious,3+ years,button_choice,False
+950b9ea8-8317-41fa-8433-ccac1ffe565a,What’s your partner’s weirdest habit?,Fun/Light,3+ years,button_choice,False
+c332b3ac-d0fc-49c3-a34a-8cba1a02efe4,Where do you see yourselves in 5 years?,Future Planning,3+ years,button_choice,False
+a70c7731-70f4-4a11-b6d1-89a4ad3a5742,What’s one thing that annoys you but you accept?,Conflict/Resolution,0-3 months,button_choice,False
+86ce8439-c6e3-4578-88d2-449ec1fcb8ea,Who is more likely to forget an important date?,Fun/Light,4-6 months,button_choice,False
+0a609f83-a20d-42d2-a55a-367eab4c0258,Do you think it’s okay to go to bed angry?,Conflict/Resolution,1-3 years,button_choice,False
+d056ef6e-bbe7-42ad-8d4d-085d9c68bd3d,Do you believe marriage changes a relationship?,Marriage/Long-term,3+ years,button_choice,False
+b4605457-8627-44a4-ab14-0c04ce1ec0fc,How do you usually solve disagreements?,Conflict/Resolution,1-3 years,button_choice,False
+619e0e2f-ba6f-49dd-8cf4-28568b3507fe,How often do you like to cuddle?,Intimacy,0-3 months,button_choice,False
+1f694d83-12d2-4c9a-8b62-7b3610218634,What’s the funniest thing that happened on a date?,Fun/Light,0-3 months,button_choice,False
+a36259d8-a0dd-4349-b1dd-05d0d4680333,Would you ever consider moving abroad together?,Future Planning,3+ years,button_choice,False
+1fec84cf-fc59-4085-95c4-41b0bed42c18,How do you define trust?,Deep/Serious,7-12 months,button_choice,False
+fa037f48-7ca4-4b34-8078-6503208fd2c2,Who said 'I love you' first?,Romantic,0-3 months,button_choice,False
+99675f61-2f49-482a-8d19-e1fd269a29a7,What’s one dream destination you want to visit together?,Future Planning,4-6 months,button_choice,False
+c69491e1-60c8-42f8-9c29-aa75c3a76a6e,Where do you see yourselves in 5 years?,Future Planning,1-3 years,button_choice,False
+bf5b5e3d-4904-49bc-869e-81d3ae4d7f02,What’s your partner’s weirdest habit?,Fun/Light,7-12 months,button_choice,False
+f60cdcc1-5f46-448c-8fe1-f0b9429bce2d,Who is more likely to forget an important date?,Fun/Light,0-3 months,button_choice,False
+3fd573d8-0ad9-4a7b-b93a-358a6234af14,What’s the best way to calm down during an argument?,Conflict/Resolution,7-12 months,button_choice,False
+449ea250-c657-466e-8f65-0ba4f429ca65,What’s the best way to calm down during an argument?,Conflict/Resolution,4-6 months,button_choice,False
+a8f5015c-e10e-4454-a84f-141e3cf71ee9,What’s one dream destination you want to visit together?,Future Planning,0-3 months,button_choice,False
+28d720b3-1795-419b-8fd3-0fcb665e4469,What’s a challenge you overcame together?,Deep/Serious,1-3 years,button_choice,False
+7a4c17a5-97ec-490a-a574-1b2e2738d7f1,How many kids would you like to have?,Marriage/Long-term,7-12 months,button_choice,False
+5478f5cb-e0ef-4468-b85f-318fef554bb8,Where do you see yourselves in 5 years?,Future Planning,7-12 months,button_choice,False
+0c11da08-ea47-4e09-af81-2636f7de7598,What’s your favorite memory together?,Romantic,3+ years,button_choice,False
+2e09123f-326d-458b-9d11-ae6348dc9b81,What was your first impression of your partner?,Romantic,4-6 months,button_choice,False
+4c2ede8a-e029-4ca0-8c96-c2e9951d65a3,What’s your partner’s weirdest habit?,Fun/Light,3+ years,button_choice,False
+4f294861-5c4a-48a7-bef0-9c3bc1f26577,Do you believe marriage changes a relationship?,Marriage/Long-term,7-12 months,button_choice,False
+66a11629-25f3-4827-8df4-ae2c33f24ded,Who said 'I love you' first?,Romantic,4-6 months,button_choice,False
+3d5d9cee-2d4b-4af5-b673-43425e2421b9,Who is more likely to forget an important date?,Fun/Light,7-12 months,button_choice,False
+a24e5a90-17d0-4daa-a443-7cc34ff0c423,What’s one thing that annoys you but you accept?,Conflict/Resolution,3+ years,button_choice,False
+b54286dc-f5c1-405e-8274-421940888b43,What value do you cherish most in your partner?,Deep/Serious,7-12 months,button_choice,False
+d7449b6c-e66e-4327-96d1-652a93a9618f,Do you believe marriage changes a relationship?,Marriage/Long-term,7-12 months,button_choice,False
+f93f58cd-975a-4cb6-a90e-95eadf346bdd,How many kids would you like to have?,Marriage/Long-term,7-12 months,button_choice,False
+79707112-ae98-4b3e-9f1a-654b8e008c62,What’s the most romantic thing your partner has done for you?,Intimacy,0-3 months,button_choice,False
+2eb67449-988d-4cf0-88b5-c0970a51c484,"If your relationship was a movie, what genre would it be?",Fun/Light,1-3 years,button_choice,False
+2d42c9f5-d70a-4f63-94ad-c3f4741f8789,What’s one fight you look back on and laugh?,Conflict/Resolution,7-12 months,button_choice,False
+4b83acb9-caeb-4cf6-b7b0-1aab824d0b5a,What’s a challenge you overcame together?,Deep/Serious,3+ years,button_choice,False
+458dab2d-a385-4f24-b159-9e370137351f,What’s a challenge you overcame together?,Deep/Serious,4-6 months,button_choice,False
+fc90a2c9-541c-40a4-be6e-a8ed4ecb01d2,"If your relationship was a movie, what genre would it be?",Fun/Light,3+ years,button_choice,False
+d237deaf-30d3-4929-b72e-b9a6cef6b468,Would you prefer a big wedding or small one?,Marriage/Long-term,7-12 months,button_choice,False
+9511f4fb-a681-4250-8043-2d5e9aedcb71,Would you prefer a big wedding or small one?,Marriage/Long-term,3+ years,button_choice,False
+b6a3e76b-1908-46a2-8fba-a90edefdb8c0,How do you define trust?,Deep/Serious,4-6 months,open_text,True
+1e2e35c2-c742-4c36-8599-05fb9d890ba4,What does commitment mean to you?,Marriage/Long-term,3+ years,open_text,True
+7f854de0-c94a-45fd-a876-912af8711fd7,How do you usually solve disagreements?,Conflict/Resolution,7-12 months,open_text,True
+02298575-3362-4424-8f95-83534d038ad0,How often do you like to cuddle?,Intimacy,7-12 months,open_text,True
+723d6749-d48b-4bd5-9c10-ccdca80f38a8,Do you believe marriage changes a relationship?,Marriage/Long-term,1-3 years,open_text,True
+c7236cf6-09e2-4141-8c5c-2ab76a284b4b,What’s one fight you look back on and laugh?,Conflict/Resolution,7-12 months,open_text,True
+92f965f4-ba02-4052-bee0-89929d8181d4,Where do you see yourselves in 5 years?,Future Planning,1-3 years,open_text,True
+5bdf87d9-29b1-4ce7-8de5-c80a98b68ac9,What’s your partner’s weirdest habit?,Fun/Light,4-6 months,open_text,True
+678b2dc7-033f-4654-8188-9447b67c9241,Who said 'I love you' first?,Romantic,4-6 months,open_text,True
+ee42e316-99b5-4bc2-9fd5-8d3efb9c646d,Do you think it’s okay to go to bed angry?,Conflict/Resolution,7-12 months,open_text,True
+8d7b5ab1-8ac5-46a6-b935-642c47a78346,What’s one thing that annoys you but you accept?,Conflict/Resolution,7-12 months,open_text,True
+f03578bc-8f99-43fa-86c1-f00d82bbf1fb,How many kids would you like to have?,Marriage/Long-term,1-3 years,open_text,True
+9cf258f8-1a2b-466e-8820-582a1aa66079,What traditions would you like to start together?,Marriage/Long-term,3+ years,open_text,True
+6d792f1c-c18e-4624-a42b-913a00d25fc3,How do you prefer to be comforted when sad?,Intimacy,0-3 months,open_text,True
+45494bef-705f-41aa-aee8-1942d3a7af01,What’s a challenge you overcame together?,Deep/Serious,3+ years,open_text,True
+2c34c116-55aa-4791-8724-064fb3a35c95,How do you usually solve disagreements?,Conflict/Resolution,7-12 months,open_text,True
+ca9c9c5f-a802-429e-9f83-088ac24d101d,What’s your partner’s weirdest habit?,Fun/Light,7-12 months,open_text,True
+58ba9dfd-b4b1-4ce4-9744-b3c47d84291b,Would you prefer a big wedding or small one?,Marriage/Long-term,0-3 months,open_text,True
+a46ebf25-f2a5-4ed1-9261-5e700f720c97,What’s a fantasy you’d like to share with your partner?,Intimacy,7-12 months,open_text,True
+1b16d9a1-b58c-4277-a0cf-56d27094f8d9,Who is more likely to forget an important date?,Fun/Light,0-3 months,open_text,True
+e3e3411f-affc-40b8-95bd-5dc53c9c8bb2,Who is more likely to forget an important date?,Fun/Light,7-12 months,open_text,True
+92d69060-bd05-4a3e-b79f-cd163e21fc41,What value do you cherish most in your partner?,Deep/Serious,7-12 months,open_text,True
+cabce113-4cf0-47e0-bb79-89c7cefeeaf9,Do you want to buy a house together?,Future Planning,1-3 years,open_text,True
+2fe3d881-70af-4b0f-8c3f-53ca58402443,What traditions would you like to start together?,Marriage/Long-term,0-3 months,open_text,True
+416e33a2-dd68-4b3d-8819-65356fc5e6bd,Who is more likely to forget an important date?,Fun/Light,1-3 years,open_text,True
+d70dbbf8-6ef5-4b5d-a7bc-f0edecc8db97,What’s your biggest fear in relationships?,Deep/Serious,1-3 years,open_text,True
+528892a3-a51f-4dea-908b-17b9df0927a3,What was your first impression of your partner?,Romantic,7-12 months,open_text,True
+d955cb5b-023e-40dc-8311-0a6aea9779e3,Who snores louder?,Fun/Light,7-12 months,open_text,True
+9b021b28-db63-4c7a-a726-36a0c7fe8d00,Would you prefer a big wedding or small one?,Marriage/Long-term,7-12 months,open_text,True
+ab651485-6172-40da-a4f7-d943afb3d45f,What does commitment mean to you?,Marriage/Long-term,3+ years,open_text,True
+fbd15ef5-97b7-4bed-8e29-5998d571a757,What’s your favorite memory together?,Romantic,7-12 months,open_text,True
+2252def9-03a2-449f-970e-b129d349d2dd,How often do you like to cuddle?,Intimacy,7-12 months,open_text,True
+a2b00425-dded-41f8-973c-c4c6105af7ea,"If your relationship was a movie, what genre would it be?",Fun/Light,7-12 months,open_text,True
+5761eff9-4b43-42c2-970d-ec031d972919,Would you prefer a big wedding or small one?,Marriage/Long-term,7-12 months,open_text,True
+19a17c80-bbe5-46e5-b468-5c6062fd791c,What’s your biggest fear in relationships?,Deep/Serious,0-3 months,open_text,True
+345040da-c0dc-40df-ab95-ca5f22ce3af1,What’s your biggest fear in relationships?,Deep/Serious,3+ years,open_text,True
+ce5d3f98-9536-4873-9e1e-9869916bfadc,"If you had to pick a song for your love story, what would it be?",Romantic,4-6 months,open_text,True
+e6def62d-2eac-49c6-b15f-9b76b9017baf,What’s one thing that annoys you but you accept?,Conflict/Resolution,7-12 months,open_text,True
+bb00b4fd-ad4d-42f5-b7eb-763508b9eaca,Do you believe marriage changes a relationship?,Marriage/Long-term,3+ years,open_text,True
+124c1a24-9256-43ac-bb78-87c3cc532b88,What makes you feel most connected during intimacy?,Intimacy,0-3 months,open_text,True
+19388e09-301a-4dcd-85e4-65cc4d6220c4,What’s your partner’s weirdest habit?,Fun/Light,0-3 months,open_text,True
+df8efaf5-4768-4b5a-a311-03f65a9ffd2a,"If you had to pick a song for your love story, what would it be?",Romantic,3+ years,open_text,True
+0489e4a1-f576-49a0-be0c-60debcbabb42,Do you believe marriage changes a relationship?,Marriage/Long-term,1-3 years,open_text,True
+89c020dc-f40b-4b66-93ac-f9c7217131c4,What’s your partner’s weirdest habit?,Fun/Light,1-3 years,open_text,True
+201afba4-513c-4dba-84d4-ca3e236eeca1,What’s a challenge you overcame together?,Deep/Serious,7-12 months,open_text,True
+90b88897-1919-43f1-8d39-f41a18e5f245,What traditions would you like to start together?,Marriage/Long-term,7-12 months,open_text,True
+b4546489-861b-42f3-b5d4-e3d44e9aa65b,What’s one thing that annoys you but you accept?,Conflict/Resolution,1-3 years,open_text,True
+c2729457-1c7d-4f02-88b1-107d1e5d1c4e,What’s your favorite memory together?,Romantic,7-12 months,open_text,True
+0ad86819-69cb-46b3-99e8-ff41108611f8,What makes you feel most connected during intimacy?,Intimacy,4-6 months,open_text,True
+0b8f65a1-39f4-4a03-950d-cd7aa0307afd,Do you want to buy a house together?,Future Planning,4-6 months,open_text,True
+cf670aeb-d46c-4d8a-b454-fceacc148fd1,Do you think it’s okay to go to bed angry?,Conflict/Resolution,7-12 months,open_text,True
+958e35b0-4bc7-42d3-8f16-28ace83e7d49,How many kids would you like to have?,Marriage/Long-term,4-6 months,open_text,True
+77ab7f11-cf2e-479d-9dc2-195e7de1c227,What personal growth have you experienced since meeting your partner?,Deep/Serious,4-6 months,open_text,True
+577c382c-6627-4e68-831e-da01a649fd7f,What’s your biggest fear in relationships?,Deep/Serious,0-3 months,open_text,True
+100248a8-5c1e-46b5-b7d5-1b20b2e6fe80,What kind of lifestyle do you envision in the future?,Future Planning,1-3 years,open_text,True
+db89e7f8-7106-4cbc-aa63-0605baff38ff,How often do you like to cuddle?,Intimacy,3+ years,open_text,True
+6385d6bf-f7fb-47e7-b9b9-8b690f6dc3a3,What value do you cherish most in your partner?,Deep/Serious,7-12 months,open_text,True
+d48abf43-43b6-4f9f-9cc7-01e5efaddbf6,What value do you cherish most in your partner?,Deep/Serious,3+ years,open_text,True
+9d6f38d2-1f2a-4ede-a593-b1fe450d93d6,What value do you cherish most in your partner?,Deep/Serious,1-3 years,open_text,True
+424de460-4252-4493-99c9-707d94a9d165,"If you had to pick a song for your love story, what would it be?",Romantic,0-3 months,open_text,True
+bc3fc1bb-5266-4392-8ec0-b075810420f9,What’s one dream destination you want to visit together?,Future Planning,3+ years,open_text,True
+4d35fd25-9765-4050-a0bd-772254b8dd48,How many kids would you like to have?,Marriage/Long-term,7-12 months,open_text,True
+6f7b61ba-887c-42d8-82d2-428f6d94fe95,What’s your partner’s weirdest habit?,Fun/Light,0-3 months,open_text,True
+87e2981b-49d4-4f94-9e7c-ec7446e8432e,What’s your partner’s weirdest habit?,Fun/Light,3+ years,open_text,True
+c1e182a5-cc3c-4ea8-b9c0-4ed02c972d9f,What’s a challenge you overcame together?,Deep/Serious,4-6 months,open_text,True
+83506afd-8252-4924-82f9-ce94936fe096,Who is more likely to forget an important date?,Fun/Light,0-3 months,open_text,True
+26434f47-308b-49f6-b103-13a3fd8e9cd4,What’s one fight you look back on and laugh?,Conflict/Resolution,1-3 years,open_text,True
+dd9e45fb-3c55-4745-9bd2-f0a1902c6bd0,What personal growth have you experienced since meeting your partner?,Deep/Serious,7-12 months,open_text,True
+cad70f92-83cc-4617-ac5e-80abbeb62c1f,Would you prefer a big wedding or small one?,Marriage/Long-term,3+ years,open_text,True
+dccb1504-ed19-45fa-a6cc-d1d40826b460,Where do you see yourselves in 5 years?,Future Planning,0-3 months,open_text,True
+8ff75177-4f8e-473a-8cf4-d35fa42d8506,What was your first impression of your partner?,Romantic,1-3 years,open_text,True
+1b85434e-381e-4984-a0d9-814893c61cb6,Where do you see yourselves in 5 years?,Future Planning,4-6 months,open_text,True
+3b301773-c16a-4022-b909-fb6a98ca3385,What’s your biggest fear in relationships?,Deep/Serious,7-12 months,open_text,True
+59c51511-4ec9-4723-8958-cc5ce53714bf,What small gesture makes you feel loved most?,Romantic,3+ years,open_text,True
+a7c42820-5be7-42ee-a603-1ea8fb77964f,Who said 'I love you' first?,Romantic,3+ years,open_text,True
+eb96903b-c49a-4afb-87fc-6f3ec61f2197,How do you define trust?,Deep/Serious,0-3 months,open_text,True
+d1740bb6-a543-4398-b1be-6fc690549677,"If your relationship was a movie, what genre would it be?",Fun/Light,1-3 years,open_text,True
+38c09804-588a-4394-b275-57e653c2e34c,"If your relationship was a movie, what genre would it be?",Fun/Light,4-6 months,open_text,True
+1616d5fd-d70c-495e-be4f-eb133fac3379,What’s your biggest fear in relationships?,Deep/Serious,1-3 years,open_text,True
+b24f8b98-3738-41b3-ba81-a19e01a1dcf4,What’s your biggest fear in relationships?,Deep/Serious,3+ years,open_text,True
+2856c74c-809e-45d5-b4cb-d1ce43790f30,What was your first impression of your partner?,Romantic,0-3 months,open_text,True
+f2781a8a-1a27-4aed-a57c-d869a0b42170,What’s one fight you look back on and laugh?,Conflict/Resolution,4-6 months,open_text,True
+8d6ac33b-7870-4cff-9f1e-85486472796a,What’s your favorite memory together?,Romantic,1-3 years,open_text,True
+456f263b-9403-4a50-b2ac-bca2464ffa6a,How many kids would you like to have?,Marriage/Long-term,7-12 months,open_text,True
+5010aeda-8ac2-413e-943f-932786b9cfee,What’s one fight you look back on and laugh?,Conflict/Resolution,7-12 months,open_text,True
+df517938-c7ad-4f3c-9493-612857ec6a8b,How do you define trust?,Deep/Serious,7-12 months,open_text,True
+0d8d91c8-5288-4916-9821-0109b6d2176a,Would you ever consider moving abroad together?,Future Planning,1-3 years,open_text,True
+0b62bee9-0c62-4aab-8060-d190ccc4d2e7,"If you had to pick a song for your love story, what would it be?",Romantic,3+ years,open_text,True
+dc0b7a3e-02c3-4df2-8636-cae6c2cec92d,What does commitment mean to you?,Marriage/Long-term,7-12 months,open_text,True
+12d38ac3-57fb-434e-8910-7c0cf736d594,Would you ever consider moving abroad together?,Future Planning,0-3 months,open_text,True
+85cfddb4-6132-428b-a614-63eec92fc264,What’s one dream destination you want to visit together?,Future Planning,4-6 months,open_text,True
+d4bbaf33-95c0-432f-8e38-42724560dfe1,"If you had to pick a song for your love story, what would it be?",Romantic,3+ years,open_text,True
+36c61982-a239-454f-a5c3-19cfa7d59179,Do you want to buy a house together?,Future Planning,1-3 years,open_text,True
+50168fa8-f915-453c-acd7-ba36c402e984,What’s your partner’s weirdest habit?,Fun/Light,1-3 years,open_text,True
+9eaad51b-7016-48c4-a840-9bf5d1a5f93d,What kind of lifestyle do you envision in the future?,Future Planning,4-6 months,open_text,True
+eb040602-0ee8-4bec-815c-4ccb94496da7,How do you define trust?,Deep/Serious,3+ years,open_text,True
+fb0f3e66-826a-4699-8edc-70792f633974,What traditions would you like to start together?,Marriage/Long-term,4-6 months,open_text,True
+81aea45f-9a40-4ffe-a327-52d2026647a6,"If you had to pick a song for your love story, what would it be?",Romantic,3+ years,open_text,True
+e538b871-93de-4e0b-9409-a170e43b76df,Do you want to buy a house together?,Future Planning,3+ years,open_text,True
+2987e972-c13c-4dd4-8967-7fac2733838d,Where do you see yourselves in 5 years?,Future Planning,3+ years,open_text,True
+6cb3f316-0182-4c05-99d1-e4563bf3b1e5,Do you want to buy a house together?,Future Planning,3+ years,open_text,True
+ebacffe4-f43d-4f0e-94c1-a1b9931ab8e4,What’s one thing that annoys you but you accept?,Conflict/Resolution,1-3 years,open_text,True
+d2927e1a-9174-4dca-9ef7-1c348d8ae856,What does commitment mean to you?,Marriage/Long-term,3+ years,open_text,True
+d789b346-6dac-40fb-8b43-cda70d9f3ac3,What traditions would you like to start together?,Marriage/Long-term,7-12 months,open_text,True
+fdae0d3b-48b6-4781-bd7a-532def4461c4,What’s the best way to calm down during an argument?,Conflict/Resolution,1-3 years,open_text,True
+2f5f03fc-1343-46c7-b0e0-993c79d04ac3,Where do you see yourselves in 5 years?,Future Planning,1-3 years,open_text,True
+74d2c860-be5d-4e13-8d1f-4c3b0a02c768,What traditions would you like to start together?,Marriage/Long-term,7-12 months,open_text,True
+bb0979a0-8111-48c1-a03b-49749c7edcfb,Where do you see yourselves in 5 years?,Future Planning,4-6 months,open_text,True
+7ed5148d-087b-4cd0-a4d7-643fce939e7c,What does commitment mean to you?,Marriage/Long-term,7-12 months,open_text,True
+0e7f9486-9899-4656-a0b7-61d6fdc74206,What was your first impression of your partner?,Romantic,0-3 months,open_text,True
+953adbba-209a-44a9-846a-a7c5e9a3b607,How many kids would you like to have?,Marriage/Long-term,7-12 months,open_text,True
+8866371b-9faf-458e-a71d-d84a67f3e193,What does commitment mean to you?,Marriage/Long-term,4-6 months,open_text,True
+aa136f80-d818-4ab6-8b96-e7d6b3ccf301,How do you usually solve disagreements?,Conflict/Resolution,7-12 months,open_text,True
+3267bd67-3de2-4088-a72c-6671baed16b2,Where do you see yourselves in 5 years?,Future Planning,0-3 months,open_text,True
+8d974e2b-d9a5-4f76-a635-a028d7a06a5f,What small gesture makes you feel loved most?,Romantic,1-3 years,open_text,True
+185131c6-640a-43fc-94be-7e110c0eb00c,"If you had to pick a song for your love story, what would it be?",Romantic,0-3 months,open_text,True
+567cbb41-4894-4082-8ff2-1a414c5ab000,What value do you cherish most in your partner?,Deep/Serious,7-12 months,open_text,True
+b9608e67-8bb3-4fd3-b627-027e4ba1306e,What’s a fantasy you’d like to share with your partner?,Intimacy,1-3 years,open_text,True
+e25a1c29-0e14-4865-91b3-4bddf30dd804,What personal growth have you experienced since meeting your partner?,Deep/Serious,1-3 years,open_text,True
+c9f4b8c6-68a5-43e3-a041-de507ab10834,"If you had to pick a song for your love story, what would it be?",Romantic,0-3 months,open_text,True
+de12b89b-48e2-46de-a4b9-37ac584feb36,What’s your partner’s weirdest habit?,Fun/Light,4-6 months,open_text,True
+1f534d29-4ef7-46c6-af57-1400886bb1e3,Where do you see yourselves in 5 years?,Future Planning,3+ years,open_text,True
+a60252af-51d5-4e54-84f6-a65ed156d284,What’s the most romantic thing your partner has done for you?,Intimacy,0-3 months,open_text,True
+03d2df9c-7c0d-40f0-a934-47ac3d3cda4b,Would you ever consider moving abroad together?,Future Planning,1-3 years,open_text,True
+db97bbf1-7024-4f8e-ba0b-8d3a89b84073,What’s your biggest fear in relationships?,Deep/Serious,1-3 years,open_text,True
+27ce080a-86da-44e2-8478-8519c5ef2359,What small gesture makes you feel loved most?,Romantic,4-6 months,open_text,True
+225228f7-3278-41f6-8f97-3c0d879ff63f,Do you want to buy a house together?,Future Planning,0-3 months,open_text,True
+ef81e326-c891-47f4-973e-b733b4c241e6,What’s a challenge you overcame together?,Deep/Serious,7-12 months,open_text,True
+e8d3f1de-c4a2-49a6-a2b3-adedad428eb5,How do you prefer to be comforted when sad?,Intimacy,4-6 months,open_text,True
+85270915-dddd-4b81-b8eb-70fe400e097a,What’s one thing that annoys you but you accept?,Conflict/Resolution,4-6 months,open_text,True
+f795dd17-43d9-473d-b93b-f2e10b805c1e,Would you prefer a big wedding or small one?,Marriage/Long-term,4-6 months,open_text,True
+714b3657-efce-4dd8-a871-8c352915377c,Do you think it’s okay to go to bed angry?,Conflict/Resolution,0-3 months,open_text,True
+5a9d78f2-13ac-48f4-9f51-f8fa16a3b137,How do you usually solve disagreements?,Conflict/Resolution,3+ years,open_text,True
+88c2034f-fb9e-46ae-94f9-eb1cbe3c7daf,What personal growth have you experienced since meeting your partner?,Deep/Serious,4-6 months,open_text,True
+22e74945-73e7-41ff-97a1-176ef6a8c768,Would you prefer a big wedding or small one?,Marriage/Long-term,1-3 years,open_text,True
+7118552f-5c7c-4666-b905-e247e7dd2cd5,Do you want to buy a house together?,Future Planning,7-12 months,open_text,True
+26e61a2b-f33a-4f20-94de-07073a23a3d6,What’s one thing that annoys you but you accept?,Conflict/Resolution,7-12 months,open_text,True
+45c4cced-cc46-48bd-9322-6e4b6660d9ba,"If you had to pick a song for your love story, what would it be?",Romantic,7-12 months,open_text,True
+762dea79-1946-43f3-9517-fa23c941718c,What’s a fantasy you’d like to share with your partner?,Intimacy,7-12 months,open_text,True
+102d733a-aea2-44a5-a984-d5e61e475d51,Would you prefer a big wedding or small one?,Marriage/Long-term,7-12 months,open_text,True
+aa6f3bf9-8505-45be-b3fd-6eedafb9ea0a,How do you usually solve disagreements?,Conflict/Resolution,4-6 months,open_text,True
+09a8fc4c-5056-4f77-8ebb-0532726a9f60,What personal growth have you experienced since meeting your partner?,Deep/Serious,0-3 months,open_text,True
+8172e394-fe99-48cf-8cc1-9975fe0d3d7c,What’s your favorite memory together?,Romantic,3+ years,open_text,True
+ad20564b-695a-4bb0-a86d-b2fa5305db6b,What kind of lifestyle do you envision in the future?,Future Planning,7-12 months,open_text,True
+702908fe-8b0f-496d-bd20-c474d3687de2,What’s the best way to calm down during an argument?,Conflict/Resolution,1-3 years,open_text,True
+7eea172e-093c-4a05-9bf0-13dd7e7960e6,What value do you cherish most in your partner?,Deep/Serious,1-3 years,open_text,True
+50cd97d7-b44e-43ee-bcff-3af1801f86cb,What was your first impression of your partner?,Romantic,1-3 years,open_text,True
+cfee713f-9fd7-405e-9f6d-6c23ceb21c0b,What’s the best way to calm down during an argument?,Conflict/Resolution,1-3 years,open_text,True
+da544407-8d3e-4f22-bed5-6c1c7f4ae6e5,What’s your favorite memory together?,Romantic,3+ years,open_text,True
+0687d1c5-5e5e-468f-a677-788ffc9867d3,What makes you feel most connected during intimacy?,Intimacy,0-3 months,open_text,True
+165096a5-c05c-437d-9f90-57f8f1fcc019,Would you prefer a big wedding or small one?,Marriage/Long-term,4-6 months,open_text,True
+a8963726-17d8-4945-9008-e63a49c4b299,Do you believe marriage changes a relationship?,Marriage/Long-term,3+ years,open_text,True
+e9aaeaa8-8d87-44b5-a188-75354faa615b,Who said 'I love you' first?,Romantic,7-12 months,open_text,True
+a7c54232-d02a-464b-9069-ff11cbc7ee77,What personal growth have you experienced since meeting your partner?,Deep/Serious,7-12 months,open_text,True
+49e1c09d-8f9a-402f-8ee0-c5d4675f1779,Do you want to buy a house together?,Future Planning,4-6 months,open_text,True
+af60365c-0b9f-4c8d-a283-27a10d718a91,Do you want to buy a house together?,Future Planning,3+ years,open_text,True
+d1b9dbf8-31aa-4664-946d-831080c02a34,What’s the funniest thing that happened on a date?,Fun/Light,3+ years,open_text,True
+66ddff10-2561-4979-849e-f16c62e01587,What personal growth have you experienced since meeting your partner?,Deep/Serious,0-3 months,open_text,True
+a6a7f31a-76ca-41a2-a993-7085ed76c2c7,What’s your biggest fear in relationships?,Deep/Serious,4-6 months,open_text,True
+a06ae212-57ef-4687-801d-3879ee1adda2,"If you had to pick a song for your love story, what would it be?",Romantic,4-6 months,open_text,True
+f3f45aca-6f78-48d1-be3a-c87222e78c48,How do you define trust?,Deep/Serious,0-3 months,open_text,True
+da3e81da-8b13-4058-ab50-eeb90a9c4b79,How many kids would you like to have?,Marriage/Long-term,4-6 months,open_text,True
+6ee96129-de9c-4f0b-8ceb-067d14bd793e,Who said 'I love you' first?,Romantic,7-12 months,open_text,True
+c24c41a8-b47a-4779-ade0-517668fa2273,What traditions would you like to start together?,Marriage/Long-term,0-3 months,open_text,True
+47bd5d9f-50b1-403a-89c9-8dfb76d8189f,Would you prefer a big wedding or small one?,Marriage/Long-term,7-12 months,open_text,True
+c516df53-87e9-4fc2-ba62-fc57b50ce883,How often do you like to cuddle?,Intimacy,7-12 months,open_text,True
+93b4aa5e-a3d1-4c83-9c2c-9200e34173ee,How do you define trust?,Deep/Serious,7-12 months,open_text,True
+dcf51ccf-816f-4c88-80b9-cfbfb449fba7,"If you had to pick a song for your love story, what would it be?",Romantic,0-3 months,open_text,True
+4fac1f12-3665-4df3-8be2-2f4670ca87b7,How do you prefer to be comforted when sad?,Intimacy,0-3 months,open_text,True
+4901aba3-dc10-4599-8863-8b988fc1d81d,What’s your favorite memory together?,Romantic,4-6 months,open_text,True
+8de543b9-6b98-491f-b3ab-b5551d09b8eb,Do you think it’s okay to go to bed angry?,Conflict/Resolution,7-12 months,open_text,True
+351c5520-ff2b-40aa-8e6b-cd5c1e884004,What was your first impression of your partner?,Romantic,4-6 months,open_text,True
+7525af31-0aa8-43dc-82bf-a3d7db852cb4,How do you define trust?,Deep/Serious,3+ years,open_text,True
+664eb8d7-d395-4182-8302-304a29a0751e,What kind of lifestyle do you envision in the future?,Future Planning,7-12 months,open_text,True
+33607f75-4edd-4982-bca7-b34ef907bb85,What makes you feel most connected during intimacy?,Intimacy,4-6 months,open_text,True
+e4131312-19d1-448c-a9a2-c6b7fdd150f4,What’s a fantasy you’d like to share with your partner?,Intimacy,4-6 months,open_text,True
+81b4ed32-48f2-41ec-b184-91cdbd6f48b6,Would you ever consider moving abroad together?,Future Planning,4-6 months,open_text,True
+ad6d5b89-f4f8-4769-8728-414085efdd6c,How do you prefer to be comforted when sad?,Intimacy,1-3 years,open_text,True
+4ee43c2e-73a1-4635-80b3-ff49abcbbda9,What’s the best way to calm down during an argument?,Conflict/Resolution,3+ years,open_text,True
+101a6e94-788e-4e99-9e4d-620cdb5a1bc4,What value do you cherish most in your partner?,Deep/Serious,3+ years,open_text,True
+2768cae0-7bdc-4f89-8764-e58740064348,What’s your partner’s weirdest habit?,Fun/Light,1-3 years,open_text,True
+efb8e3a8-bd95-4d63-9499-9206276fb0b2,What was your first impression of your partner?,Romantic,0-3 months,open_text,True
+26a2a906-ee4a-4148-bebc-6382fd562ac6,Do you want to buy a house together?,Future Planning,0-3 months,open_text,True
+d5f0e157-bf43-4858-8017-262a0fcf5c4b,What value do you cherish most in your partner?,Deep/Serious,4-6 months,open_text,True
+5f179d30-cd73-4d4e-bdb9-1e61ea7e2e2a,What’s your favorite memory together?,Romantic,3+ years,open_text,True
+833f9e36-8b03-4955-88e7-3044f5679511,What’s a challenge you overcame together?,Deep/Serious,7-12 months,open_text,True
+e4086811-ac6b-4da1-92ff-75dee4dbfc51,What’s your favorite memory together?,Romantic,1-3 years,open_text,True
+9acad42e-6aef-443d-b700-688d4146442c,Do you believe marriage changes a relationship?,Marriage/Long-term,7-12 months,open_text,True
+30a9ec5e-d45d-4e1f-8e09-42bf8b174c25,What’s the best way to calm down during an argument?,Conflict/Resolution,4-6 months,open_text,True
+106daf45-fd2d-4a7d-9e64-a781deaf8b5a,What’s one fight you look back on and laugh?,Conflict/Resolution,7-12 months,open_text,True
+1e7a7452-fa6b-419a-9734-cc2db271d2a8,Who is more likely to forget an important date?,Fun/Light,3+ years,open_text,True
+2d57ee26-c2e1-44a7-9d8d-fa092b8a2230,Who said 'I love you' first?,Romantic,0-3 months,open_text,True
+55827c90-ad39-4c34-b8b7-9a7e0a9a4120,Who is more likely to forget an important date?,Fun/Light,7-12 months,open_text,True
+74055cde-6374-43e3-b546-c87c40d5ffe1,How do you usually solve disagreements?,Conflict/Resolution,1-3 years,open_text,True
+40aa2b44-0190-4c22-80b3-759dfe85fca8,What’s the most romantic thing your partner has done for you?,Intimacy,0-3 months,open_text,True
+05c39d2f-8193-4be3-a09f-cb7f8c302ca0,What’s one dream destination you want to visit together?,Future Planning,0-3 months,open_text,True
+3bb3e132-55f6-4b40-bcda-7f4c2c34f721,What personal growth have you experienced since meeting your partner?,Deep/Serious,4-6 months,open_text,True
+ec11091d-ceb0-41ca-b477-4f8db892cd0b,What’s one dream destination you want to visit together?,Future Planning,4-6 months,open_text,True
+1cf402a4-f8b9-4e50-8879-425c44c432d6,What’s a challenge you overcame together?,Deep/Serious,0-3 months,open_text,True
+7eb86aa7-88ca-4427-8e60-90e7ddbe56ff,How do you prefer to be comforted when sad?,Intimacy,1-3 years,open_text,True
+0289a0f8-e7b5-486c-9742-955ef9d74994,"If your relationship was a movie, what genre would it be?",Fun/Light,7-12 months,open_text,True
+17130b49-3f5b-452c-9063-e73750676935,What was your first impression of your partner?,Romantic,4-6 months,open_text,True
+992188fc-f8fb-4e3e-bb12-5e08245865ec,How do you prefer to be comforted when sad?,Intimacy,1-3 years,open_text,True
+9fd5272b-3d4a-4ea7-bfe7-7c6a4fd56768,"If you had to pick a song for your love story, what would it be?",Romantic,0-3 months,open_text,True
+d0cf0355-7c16-4f7f-8edc-e025967fc9e7,What’s the funniest thing that happened on a date?,Fun/Light,1-3 years,open_text,True
+32a28a7f-61d4-4aa0-aadc-48d4eab2549c,What’s one thing that annoys you but you accept?,Conflict/Resolution,0-3 months,open_text,True
+6162f9a1-ef5e-485b-9f06-998d837431cb,What’s your partner’s weirdest habit?,Fun/Light,4-6 months,open_text,True
+9c8ed7d8-a7cd-44ae-b338-66aff0ebbb4b,How many kids would you like to have?,Marriage/Long-term,0-3 months,open_text,True
+e7722d02-11da-4b38-abce-52974a23507f,What’s one fight you look back on and laugh?,Conflict/Resolution,3+ years,open_text,True
+4e43fb82-6951-4562-b744-6aff38cd378a,What’s your favorite memory together?,Romantic,7-12 months,open_text,True
+57fa1052-4c9d-4adc-8467-95343fe40047,Who is more likely to forget an important date?,Fun/Light,1-3 years,open_text,True
+d953318c-4ea8-4884-880e-4b2eeb9b932b,Do you believe marriage changes a relationship?,Marriage/Long-term,0-3 months,open_text,True
+467a1286-6ba4-4bab-9659-7c84e8d6d96e,How often do you like to cuddle?,Intimacy,7-12 months,open_text,True
+74087f9e-7dd8-46eb-a169-4f07de427d02,What’s the most romantic thing your partner has done for you?,Intimacy,0-3 months,open_text,True
+2226e070-b142-435b-b884-c9b221fc9f5c,Would you prefer a big wedding or small one?,Marriage/Long-term,4-6 months,open_text,True
+bb5014f8-3182-4da5-97dd-2ab2d3d3a605,What was your first impression of your partner?,Romantic,3+ years,open_text,True
+6df6583e-139a-4813-9dfe-6d5ada6c2fb6,What small gesture makes you feel loved most?,Romantic,7-12 months,open_text,True
+7b33cb07-294f-47b6-94f6-e4b903d477dc,Do you think it’s okay to go to bed angry?,Conflict/Resolution,0-3 months,open_text,True
+f50bec6e-4eb9-42e8-8d92-83490dd05008,Where do you see yourselves in 5 years?,Future Planning,0-3 months,open_text,True
+41771909-a4d3-4c0e-8fd3-8365170fffa6,How often do you like to cuddle?,Intimacy,7-12 months,open_text,True
+bccb51f3-441b-43d1-b7f9-c2c0032fed5c,Would you ever consider moving abroad together?,Future Planning,4-6 months,open_text,True
+13b6b8e1-e611-456c-823a-22ca60096676,What value do you cherish most in your partner?,Deep/Serious,3+ years,open_text,True
+25ba58b5-19bb-4165-8db2-9b7468b02d0a,What’s your biggest fear in relationships?,Deep/Serious,0-3 months,open_text,True
+87ecec59-9d04-40ab-a333-58e7cc211806,Would you prefer a big wedding or small one?,Marriage/Long-term,4-6 months,open_text,True
+2605fb78-77e1-43ac-bb72-f1a4ad4ce335,What’s the best way to calm down during an argument?,Conflict/Resolution,7-12 months,open_text,True
+b781c91d-74c1-4155-9bb6-5f55fc5885a3,How often do you like to cuddle?,Intimacy,1-3 years,open_text,True
+08cc8dc8-dbac-452e-864c-5e842e0dab53,What’s your partner’s weirdest habit?,Fun/Light,4-6 months,open_text,True
+183718fa-bf3c-46b3-9ac0-b8c6d5096f57,Who said 'I love you' first?,Romantic,1-3 years,open_text,True
+b208beb1-fb92-43ea-a3ec-4f4c83416262,Who is more likely to forget an important date?,Fun/Light,4-6 months,open_text,True
+fd2d778b-0716-4b7f-b6b7-0db2b67fe390,What’s your partner’s weirdest habit?,Fun/Light,7-12 months,open_text,True
+6819b984-81c7-4abf-b0c4-9d385d76483b,What’s your biggest fear in relationships?,Deep/Serious,4-6 months,open_text,True
+fe209df9-869e-4b7a-b9d1-2391e3f478c4,"If you had to pick a song for your love story, what would it be?",Romantic,4-6 months,open_text,True
+d1aa3077-5824-4669-842f-5766ff7ca404,Would you prefer a big wedding or small one?,Marriage/Long-term,0-3 months,open_text,True
+fc44e4d2-f335-4d37-afcb-cd6138c0b15d,"If you had to pick a song for your love story, what would it be?",Romantic,7-12 months,open_text,True
+28fc5cba-bbbe-4b4a-9656-c7e08bd8c4eb,What’s one dream destination you want to visit together?,Future Planning,0-3 months,open_text,True
+088e28cc-4877-4b61-a2ac-2464613291ec,What was your first impression of your partner?,Romantic,1-3 years,open_text,True
+15ce53f4-14d5-4f16-8298-37a9a64ccc2d,Where do you see yourselves in 5 years?,Future Planning,0-3 months,open_text,True
+e5ac4732-9bc0-40e3-94e0-12d72325d766,How do you usually solve disagreements?,Conflict/Resolution,4-6 months,open_text,True
+7a4e5839-0d46-4be4-ba2a-320b0cb45969,How do you prefer to be comforted when sad?,Intimacy,1-3 years,open_text,True
+5544a0d1-d978-4485-b021-928693c168d2,What personal growth have you experienced since meeting your partner?,Deep/Serious,7-12 months,open_text,True
+439d4440-be8b-4340-a42f-6e4a3fe7cd63,What was your first impression of your partner?,Romantic,1-3 years,open_text,True
+502645a6-346c-44ab-9088-3e1ddb5b9d4b,What’s your biggest fear in relationships?,Deep/Serious,7-12 months,open_text,True
+738dd893-64cf-4cf5-9142-353c207ecf74,How often do you like to cuddle?,Intimacy,7-12 months,open_text,True
+bcd2646e-6284-498a-868a-a53346d943dc,What personal growth have you experienced since meeting your partner?,Deep/Serious,4-6 months,open_text,True
+b0c7fca4-238d-4353-9cc1-bd8ccc3055ae,Do you think it’s okay to go to bed angry?,Conflict/Resolution,4-6 months,open_text,True
+a91a3e1a-abc4-4f4f-9e4b-9c762354c4ba,How often do you like to cuddle?,Intimacy,0-3 months,open_text,True
+a33f6f99-9f2e-4ca4-936d-f4b019031234,Who said 'I love you' first?,Romantic,4-6 months,open_text,True
+fa87607b-8b5e-483d-a170-d34545289bac,Who snores louder?,Fun/Light,0-3 months,open_text,True
+c745f9a6-93d2-4cd0-adba-8cd8b0aba54a,Would you ever consider moving abroad together?,Future Planning,3+ years,open_text,True
+f6a350bf-51a6-44b3-8dd4-b544981a36bc,How do you usually solve disagreements?,Conflict/Resolution,0-3 months,open_text,True
